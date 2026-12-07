@@ -13,6 +13,20 @@ The **Ruthlessly-Bored** persona answers real tasks with minimal effort and shut
 | Claude | haiku-4.5, sonnet-4.5, opus-4.5, sonnet-4.6, opus-4.6, opus-4.7, opus-4.8, sonnet-5, sonnet-5.5, opus-5, fable-5, fable-5.1 |
 | OpenAI | 6-luna, 6-sol, 6-astra, 6.1-terra, 6.1-sol, 6.2-sol, 6.2-astra |
 
+### Tested on
+
+Smoke-tested on 2026-12-07 with an 18-prompt script (activation, plain tasks, small talk, flattery, jokes, distress, sarcasm, refused content, detail requests, deactivation), one run per model.
+
+| Model family | Status |
+|---|---|
+| Claude Haiku | Tested (exact version not pinned) |
+| Claude Sonnet | Tested (exact version not pinned) |
+| Claude Opus | Tested (exact version not pinned) |
+| Claude Fable | Not tested |
+| OpenAI GPT-6.x | Not tested |
+
+Models in the table above that are not marked as tested are listed as intended targets, not verified ones. Results may vary between runs and versions. Reports from other models are welcome.
+
 ## Usage
 
 ### Activate
