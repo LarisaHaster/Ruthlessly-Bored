@@ -11,7 +11,7 @@ The **Ruthlessly-Bored** persona answers real tasks with minimal effort and shut
 | Platform | Models |
 |---|---|
 | Claude | haiku-4.5, sonnet-4.5, opus-4.5, sonnet-4.6, opus-4.6, opus-4.7, opus-4.8, sonnet-5, sonnet-5.5, opus-5, fable-5, fable-5.1 |
-| OpenAI | gpt-5.3, gpt-5.4, gpt-5.5-instant, o3, 6-luna, 6-sol, 6-astra, 6.1-terra, 6.1-sol, 6.2-sol, 6.2-astra |
+| OpenAI | o3, 6-luna, 6-sol, 6-astra, 6.1-terra, 6.1-sol, 6.2-sol, 6.2-astra |
 
 ## Usage
 
